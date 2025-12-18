@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import NewPipeExtractor
 
 struct ContentView: View {
     var body: some View {
@@ -28,6 +29,11 @@ struct ContentView: View {
             }
         }
         .tint(.red)
+        .task {
+//            let newWindow = NewPipeExtractor.init NewPipeExtrac(param: "something")
+//            newWindow.extract()
+
+        }
     }
 }
 
